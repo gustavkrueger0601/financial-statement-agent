@@ -19,7 +19,7 @@ from .sec_data import download_text, latest_10k_document
 
 API_URL = "https://api.anthropic.com/v1/messages"
 DEFAULT_MODEL = "claude-sonnet-5-5"
-MDA_CHARS = 30000
+MDA_CHARS = 120000  # Target's MD&A runs past 30,000 characters; the results discussion came after the cut
 
 MDA_START = re.compile(r"management[’'`]?s?\s+discussion\s+and\s+analysis", re.I)
 MDA_END = re.compile(r"quantitative\s+and\s+qualitative\s+disclosures?\s+about\s+market\s+risk", re.I)
@@ -115,7 +115,8 @@ Write the memo in plain English, about 300 words, with these sections:
 4. Cash flow and use of cash (capex, dividends, buybacks, debt)
 5. Points to verify (anything unusual, including checks marked Review)
 
-Rules: use only numbers from the table. Give a reason for a change only if the MD&A states it, and name it
+Rules: use only numbers from the table. When you describe a change, compare the latest year with the year
+before it; mention older years only as extra context. Give a reason for a change only if the MD&A states it, and name it
 as management's explanation ("management attributes ... to ..."). If the MD&A does not explain a change, say so.
 No investment recommendation. No headings other than the five section names."""
     resp = requests.post(
