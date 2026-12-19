@@ -63,6 +63,15 @@ def numbers_table(m: Model) -> str:
         for line in st.lines:
             if line.kind != "header":
                 rows.append(f"{line.label} | " + " | ".join(_fmt(x) for x in line.values))
+    rows.append("-- Change vs. prior year (%) --")
+    for st, key in ((m.income, "net_sales"), (m.income, "operating_income"), (m.income, "net_income"), (m.cash, "cfo")):
+        try:
+            line = st.get(key)
+        except StopIteration:
+            continue
+        v = line.values
+        ch = [None] + [None if (a in (None, 0) or b is None) else (b - a) / abs(a) for a, b in zip(v, v[1:])]
+        rows.append(f"{line.label} | " + " | ".join(_fmt(x, True) for x in ch))
     rows.append("-- Ratios --")
     for name, vals in ratios(m).items():
         pct = name in {"Debt ratio", "Gross margin", "Profit margin", "Return on assets"}
@@ -116,17 +125,21 @@ Write the memo in plain English, about 300 words, with these sections:
 5. Points to verify (anything unusual, including checks marked Review)
 
 Rules: use only numbers from the table. When you describe a change, compare the latest year with the year
-before it; mention older years only as extra context. Give a reason for a change only if the MD&A states it, and name it
+before it; mention older years only as extra context. If you say how many years in a row something rose or
+fell, count it from the "Change vs. prior year" rows. Give a reason for a change only if the MD&A states it, and name it
 as management's explanation ("management attributes ... to ..."). If the MD&A does not explain a change, say so.
 No investment recommendation. No headings other than the five section names."""
     resp = requests.post(
         API_URL,
         headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-        json={"model": os.environ.get("ANTHROPIC_MODEL", DEFAULT_MODEL), "max_tokens": 1500,
+        json={"model": os.environ.get("ANTHROPIC_MODEL", DEFAULT_MODEL), "max_tokens": 6000,
               "messages": [{"role": "user", "content": prompt}]},
         timeout=120,
     )
     if resp.status_code != 200:
         return f"(AI notes could not be created: {resp.status_code} {resp.text[:300]})"
     data = resp.json()
-    return "".join(part.get("text", "") for part in data.get("content", []))
+    text = "".join(part.get("text", "") for part in data.get("content", []) if part.get("type") == "text")
+    if data.get("stop_reason") == "max_tokens":
+        text += "\n\n*(The notes were cut off at the length limit.)*"
+    return text
