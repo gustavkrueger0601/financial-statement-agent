@@ -1,0 +1,7 @@
+FRESH set: 100 companies counted
+  Numbers reconcile (checks 1-3):  93 of 100
+  Pass all core checks (1-4):      71 of 100
+  balance_sheet      94 of 100
+  cash               98 of 100
+  retained_earnings  97 of 100
+  derived            76 of 100

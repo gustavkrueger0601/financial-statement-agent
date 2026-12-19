@@ -1,0 +1,5 @@
+DEV set: 54 of 70 companies pass all core checks
+  balance_sheet      70 of 70
+  cash               69 of 70
+  retained_earnings  70 of 70
+  derived            54 of 70

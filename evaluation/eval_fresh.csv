@@ -1,0 +1,101 @@
+ticker,company,sector,years,passed,reconciles,balance_sheet,cash,retained_earnings,derived,derived_max_pct,missing,review
+ABNB,"Airbnb, Inc.",Consumer discretionary,FY2021-FY2025,False,True,True,True,True,False,8.1,,"Derived line: Other non-operating items, net [13, 210, 804, 818, 705]"
+ADM,Archer-Daniels-Midland Co,Consumer staples,FY2021-FY2025,True,True,True,True,True,True,1.3,,"Derived line: Other non-operating items, net [662, 1275, 964, 907, 539]"
+ALGN,ALIGN TECHNOLOGY INC,Health care,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+ANET,"Arista Networks, Inc.",Tech,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+APA,APA Corp,Energy and materials,FY2021-FY2025,False,True,True,True,True,True,0.0,net_sales,"Other retained earnings changes vs. share repurchases [-253, -163, -44, 39, 102]; Dividends declared vs. dividends paid [-35, -38, 0, 0, 0]; Missing values [None, None, None, None, None]"
+APH,AMPHENOL CORP /DE/,Tech,FY2021-FY2025,True,True,True,True,True,True,2.5,,"Dividends declared vs. dividends paid [-33, -5, -7, -68, -107]; Derived line: Other operating expenses (income), net [-247, -302, -308, -326, -544]; Derived line: Other non-operating items, net [0, 0, 5, 0, 0]"
+APP,AppLovin Corp,Communication,FY2021-FY2025,True,True,True,True,True,True,0.0,,"Other retained earnings changes vs. share repurchases [None, None, None, 814, -6]"
+AXON,"AXON ENTERPRISE, INC.",Industrials,FY2021-FY2025,True,True,True,True,True,True,2.7,,"Derived line: Other non-operating items, net [0, 0, 0, 0, 75]"
+BF-B,BROWN FORMAN CORP,Consumer staples,FY2022-FY2026,False,True,True,True,True,False,12.9,,"Derived line: Other operating expenses (income), net [418, 545, 199, 405, 478]"
+BKR,Baker Hughes Co,Energy and materials,FY2021-FY2025,False,True,True,True,True,False,72.9,,"Other retained earnings changes vs. share repurchases [1027, 1554, 1323, 1320, 1294]; Derived line: Other non-operating items, net [0, 0, 10, 41, -20216]; Missing values [None, None, None, None, None]"
+CARR,CARRIER GLOBAL Corp,Industrials,FY2021-FY2025,False,False,True,False,True,False,12.0,,"Ending cash ties to the balance sheet [-218, 5, 1, 3, 2]; Other retained earnings changes vs. share repurchases [490, None, -29, 1840, None]; Derived line: Other operating expenses (income), net [0, -2080, -98, -548, 0]; Missing values [None, None, None, None, None]"
+CHD,CHURCH & DWIGHT CO INC /DE/,Consumer staples,FY2021-FY2025,False,True,True,True,True,False,11.5,,"Derived line: Other operating expenses (income), net [253, 617, 294, 676, 316]; Derived line: Other non-operating items, net [9, 16, 22, 35, 31]"
+CIEN,CIENA CORP,Tech,FY2022-FY2026,True,True,True,True,True,True,1.3,,"Derived line: Other non-operating items, net [13, 59, 52, 51, 60]"
+CRL,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",Health care,FY2021-FY2025,False,True,True,True,True,False,70.8,,"Derived line: Other operating expenses (income), net [2065, 2356, 2450, 2710, 2844]; Derived line: Other non-operating items, net [1, 1, 5, 9, 5]"
+CRWD,"CrowdStrike Holdings, Inc.",Tech,FY2021-FY2025,True,True,True,True,True,True,5.0,,"Derived line: Other non-operating items, net [4, 52, 149, 196, 195]"
+CVNA,CARVANA CO.,Consumer discretionary,FY2021-FY2025,False,True,True,True,True,False,10.9,,"Derived line: Other operating expenses (income), net [0, 861, 8, 12, 3]; Derived line: Other items (e.g. discontinued operations, minority interests) [152, 1307, 1178, -206, -504]"
+CVS,CVS HEALTH Corp,Health care,FY2021-FY2025,True,True,True,True,True,True,0.2,,"Derived line: Other non-operating items, net [-452, 0, 0, 491, 483]"
+CVX,CHEVRON CORP,Energy and materials,FY2021-FY2025,True,True,True,True,True,True,0.0,,"Other retained earnings changes vs. share repurchases [1159, None, None, None, None]"
+DAL,"DELTA AIR LINES, INC.",Industrials,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+DASH,"DoorDash, Inc.",Consumer discretionary,FY2021-FY2025,True,True,True,True,True,True,1.9,,"Derived line: Other non-operating items, net [3, 32, 152, 199, 211]"
+DDOG,"Datadog, Inc.",Tech,FY2021-FY2025,True,True,True,True,True,True,2.1,,"Derived line: Other non-operating items, net [-21, -2, 3, -1, 12]"
+DHI,HORTON D R INC /DE/,Consumer discretionary,FY2022-FY2026,True,True,True,True,True,True,0.0,,
+DPZ,DOMINOS PIZZA INC,Consumer discretionary,FY2021-FY2025,False,True,True,True,True,False,9.4,,"Derived line: Other operating expenses (income), net [407, 384, 393, 422, 467]"
+DVA,DAVITA INC.,Health care,FY2021-FY2025,True,True,True,True,True,True,0.2,,"Other retained earnings changes vs. share repurchases [62, 62, 4, None, -1301]; Derived line: Other non-operating items, net [0, 0, -8, -20, -14]"
+DXCM,DEXCOM INC,Health care,FY2021-FY2025,True,True,True,True,True,True,0.6,,"Derived line: Other non-operating items, net [15, 15, 16, 15, 14]"
+EBAY,EBAY INC,Consumer discretionary,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+EFX,EQUIFAX INC,Industrials,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+EME,"EMCOR Group, Inc.",Industrials,FY2021-FY2025,True,True,True,True,True,True,0.9,,"Derived line: Other operating expenses (income), net [0, 0, 2, 0, -145]"
+EW,Edwards Lifesciences Corp,Health care,FY2021-FY2025,True,True,True,True,True,True,4.6,,"Derived line: Other operating expenses (income), net [-238, -99, 32, -54, 148]"
+EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON INC,Industrials,FY2021-FY2025,True,True,True,True,True,True,0.0,,"Other retained earnings changes vs. share repurchases [315, 129, 112, 123, 148]"
+FDXF,"FedEx Freight Holding Company, Inc.",Industrials,FY2024-FY2026,False,False,False,False,False,True,0.0,total_assets,"Ending cash ties to the balance sheet [None, None, None]; Other retained earnings changes vs. share repurchases [None, 1054, -3516]; Missing values [None, None, None]"
+FOX,Fox Corp,Communication,FY2022-FY2026,False,True,True,True,True,False,23.5,,"Other retained earnings changes vs. share repurchases [519, 820, 566, 293, 494]; Dividends declared vs. dividends paid [34, 34, 31, 31, 44]; Derived line: Other non-operating items, net [-2430, -3507, -2335, -2756, -2821]; Missing values [None, None, None, None, None]"
+FSLR,"FIRST SOLAR, INC.",Tech,FY2021-FY2025,False,True,True,True,True,False,6.9,,"Derived line: Other operating expenses (income), net [-126, -180, 93, 84, 86]; Derived line: Other non-operating items, net [-2, 17, 76, 64, 43]"
+GEV,GE Vernova Inc.,Industrials,FY2022-FY2025,False,False,False,True,False,True,1.9,total_assets,"Other retained earnings changes vs. share repurchases [None, 438, 172, None]; Dividends declared vs. dividends paid [0, 0, -70, -66]; Derived line: Other operating expenses (income), net [0, 0, 0, 1]; Derived line: Other non-operating items, net [37, 469, 655, 645]; Missing values [None, None, None, None]"
+HAL,HALLIBURTON CO,Energy and materials,FY2021-FY2025,True,True,True,True,True,True,1.0,,"Other retained earnings changes vs. share repurchases [-277, -25, 702, 900, None]; Derived line: Other non-operating items, net [6, -72, -241, -8, -9]"
+HII,"HUNTINGTON INGALLS INDUSTRIES, INC.",Industrials,FY2021-FY2025,False,True,True,True,True,False,84.1,,"Derived line: Other operating expenses (income), net [7786, 8789, 9269, 9674, 10495]; Derived line: Other non-operating items, net [181, 276, 148, 179, 190]"
+HLT,Hilton Worldwide Holdings Inc.,Consumer discretionary,FY2021-FY2025,True,True,True,True,True,True,1.3,,"Derived line: Other non-operating items, net [-76, 5, -108, -12, -11]"
+HPQ,HP INC,Tech,FY2022-FY2026,True,True,True,True,True,True,0.5,,"Derived line: Other operating expenses (income), net [7, 267, -128, -121, -53]"
+HRL,HORMEL FOODS CORP /DE/,Consumer staples,FY2022-FY2026,False,False,False,True,True,True,1.2,,"Derived line: Other operating expenses (income), net [-62, -48, -87, 141, 30]; Missing values [None, None, None, None, None]"
+HSY,HERSHEY CO,Consumer staples,FY2021-FY2025,True,True,True,True,True,True,0.4,,"Derived line: Other operating expenses (income), net [-37, -45, -50, -27, -41]; Derived line: Other non-operating items, net [12, 11, 24, 29, 47]; Missing values [None, None, None, None, None]"
+IDXX,IDEXX LABORATORIES INC /DE,Health care,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+IFF,INTERNATIONAL FLAVORS & FRAGRANCES INC,Energy and materials,FY2021-FY2025,False,True,True,True,True,False,19.4,,"Dividends declared vs. dividends paid [-118, -5, -1, 105, 0]; Derived line: Other operating expenses (income), net [-384, 1927, 2226, -323, 830]; Derived line: Other non-operating items, net [0, 11, -23, 29, 264]"
+ILMN,"ILLUMINA, INC.",Health care,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+INCY,INCYTE CORP,Health care,FY2021-FY2025,False,True,True,True,True,False,5.8,,"Other retained earnings changes vs. share repurchases [None, None, None, 739, None]; Derived line: Other non-operating items, net [-24, -47, 202, 245, 127]"
+IP,INTERNATIONAL PAPER CO /NEW/,Energy and materials,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+IQV,IQVIA HOLDINGS INC.,Health care,FY2021-FY2025,True,True,True,True,True,True,0.6,,"Derived line: Other operating expenses (income), net [20, 28, 84, 67, 105]; Derived line: Other non-operating items, net [-20, 13, 30, 47, 39]"
+IR,Ingersoll Rand Inc.,Industrials,FY2021-FY2025,True,True,True,True,True,True,2.0,,"Derived line: Other operating expenses (income), net [-101, -112, -122, -73, 132]; Derived line: Other non-operating items, net [-9, -1, -14, -3, 0]"
+JBHT,HUNT J B TRANSPORT SERVICES INC,Industrials,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+JBL,JABIL INC,Tech,FY2022-FY2026,True,True,True,True,True,True,1.5,,"Derived line: Other operating expenses (income), net [52, 90, -447, 423, 361]; Derived line: Other non-operating items, net [-4, 0, 0, -46, 0]"
+KEYS,"Keysight Technologies, Inc.",Tech,FY2022-FY2026,True,True,True,True,True,True,1.9,,"Derived line: Other non-operating items, net [16, 102, 81, 102, 78]"
+KLAC,KLA CORP,Tech,FY2022-FY2026,True,True,True,True,True,True,3.0,,"Other retained earnings changes vs. share repurchases [375, -860, 35, 36, 21]; Derived line: Other non-operating items, net [0, -13, -289, -239, 0]"
+KMI,"KINDER MORGAN, INC.",Energy and materials,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+LDOS,"Leidos Holdings, Inc.",Industrials,FY2021-FY2025,True,True,True,True,True,True,3.6,,"Dividends declared vs. dividends paid [-201, -198, -202, -208, -211]; Derived line: Other operating expenses (income), net [-98, -71, 553, -162, -196]"
+LH,LABCORP HOLDINGS INC.,Health care,FY2021-FY2025,True,True,True,True,True,True,2.6,,"Other retained earnings changes vs. share repurchases [269, 145, -1855, 162, 151]; Derived line: Other operating expenses (income), net [-323, -28, 41, -336, -270]; Derived line: Other non-operating items, net [35, 13, 27, 21, 2]"
+LHX,"L3HARRIS TECHNOLOGIES, INC. /DE/",Industrials,FY2021-FY2025,False,False,False,True,True,True,2.7,net_sales,"Other retained earnings changes vs. share repurchases [3216, 911, 436, 457, 924]; Derived line: Other operating expenses (income), net [-353, 469, -13, 38, 0]; Derived line: Other non-operating items, net [415, 0, 0, 0, 0]; Missing values [None, None, None, None, None]"
+LITE,Lumentum Holdings Inc.,Tech,FY2022-FY2026,False,True,True,True,True,False,256.4,,"Derived line: Other operating expenses (income), net [62, 113, 157, 70, 89]; Derived line: Other items (e.g. discontinued operations, minority interests) [0, 0, 0, 0, -7729]"
+LVS,LAS VEGAS SANDS CORP,Consumer discretionary,FY2021-FY2025,True,True,True,True,True,True,3.1,,"Other retained earnings changes vs. share repurchases [None, None, None, None, 2355]; Derived line: Other non-operating items, net [-133, 116, 288, 275, 156]"
+MAS,MASCO CORP /DE/,Industrials,FY2021-FY2025,True,True,True,True,True,True,0.5,,"Dividends declared vs. dividends paid [36, -1, 0, 1, 1]; Derived line: Other operating expenses (income), net [45, 26, 15, 0, 5]"
+MGM,MGM Resorts International,Consumer discretionary,FY2021-FY2025,False,False,False,True,True,False,60.7,,"Other retained earnings changes vs. share repurchases [None, 1760, 20, 29, 47]; Derived line: Other operating expenses (income), net [3744, 3979, 8758, 10094, 10641]; Missing values [None, None, None, None, None]"
+MLM,MARTIN MARIETTA MATERIALS INC,Energy and materials,FY2021-FY2025,False,True,True,True,True,False,22.5,,"Derived line: Other operating expenses (income), net [24, -181, -13, -1272, 9]"
+MOS,MOSAIC CO,Energy and materials,FY2021-FY2025,True,True,True,True,True,True,4.5,,"Other retained earnings changes vs. share repurchases [None, 499, -19, 17, None]; Derived line: Other operating expenses (income), net [301, 473, 372, 393, 546]; Derived line: Other non-operating items, net [-78, 98, 194, -164, 272]"
+MSI,"Motorola Solutions, Inc.",Tech,FY2021-FY2025,True,True,True,True,True,True,1.9,,"Derived line: Other operating expenses (income), net [-152, -101, -99, -181, -218]"
+MU,MICRON TECHNOLOGY INC,Tech,FY2022-FY2026,True,True,True,True,True,True,3.0,,"Other retained earnings changes vs. share repurchases [None, 317, 93, -306, -443]; Dividends declared vs. dividends paid [109, -5, -5, -5, 2]; Derived line: Other operating expenses (income), net [14, 295, -250, 100, 567]; Derived line: Other non-operating items, net [96, 468, 529, 496, 1084]"
+NSC,NORFOLK SOUTHERN CORP,Industrials,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+NUE,NUCOR CORP,Energy and materials,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+NVR,NVR INC,Consumer discretionary,FY2021-FY2025,False,True,True,True,True,False,82.9,,"Derived line: Other items (e.g. discontinued operations, minority interests) [-7308, -8234, -7562, -8381, -8562]; Missing values [None, None, None, None, None]"
+NWS,NEWS CORP,Communication,FY2022-FY2026,False,True,True,True,True,False,46.2,,"Other retained earnings changes vs. share repurchases [349, 417, 278, 297, 707]; Derived line: Other non-operating items, net [-4402, -3675, -3776, -3907, -4115]"
+NXPI,NXP Semiconductors N.V.,Tech,FY2021-FY2025,True,True,True,True,True,True,3.8,,"Other retained earnings changes vs. share repurchases [1707, 920, 486, 876, 363]; Derived line: Other non-operating items, net [369, 427, 438, 398, 466]"
+OKTA,"Okta, Inc.",Tech,FY2021-FY2025,True,True,True,True,True,True,4.7,,"Derived line: Other non-operating items, net [0, 0, 106, 19, 0]"
+ON,ON SEMICONDUCTOR CORP,Tech,FY2021-FY2025,True,True,True,True,True,True,0.0,,"Other retained earnings changes vs. share repurchases [None, 287, None, None, None]"
+ORLY,O REILLY AUTOMOTIVE INC,Consumer discretionary,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+OTIS,Otis Worldwide Corp,Industrials,FY2021-FY2025,False,True,True,True,True,False,70.5,,"Other retained earnings changes vs. share repurchases [None, -547, None, None, 610]; Derived line: Other operating expenses (income), net [9880, 9548, 9802, 10059, 9992]"
+P,"Everpure, Inc.",Tech,FY2021-FY2025,True,True,True,True,True,True,0.0,,"Other retained earnings changes vs. share repurchases [None, 317, None, None, None]"
+PLTR,Palantir Technologies Inc.,Tech,FY2021-FY2025,False,True,True,True,True,False,6.9,,"Derived line: Other non-operating items, net [2, 24, 136, 197, 229]"
+PTC,PTC INC.,Tech,FY2022-FY2026,True,True,True,True,True,True,0.0,,
+PWR,"QUANTA SERVICES, INC.",Industrials,FY2021-FY2025,True,True,True,True,True,True,1.9,,"Derived line: Other operating expenses (income), net [134, 320, 254, 340, 474]; Derived line: Other non-operating items, net [3, 3, 11, 32, 16]"
+RL,RALPH LAUREN CORP,Consumer discretionary,FY2022-FY2025,True,True,True,True,True,True,0.0,,"Dividends declared vs. dividends paid [-48, -1, 2, -3, -4]"
+ROK,"ROCKWELL AUTOMATION, INC",Industrials,FY2022-FY2026,True,True,True,True,True,True,4.9,,"Other retained earnings changes vs. share repurchases [None, None, None, -4066, None]; Derived line: Other operating expenses (income), net [0, -236, -403, -280, 0]"
+RVTY,"REVVITY, INC.",Health care,FY2021-FY2025,False,True,True,True,True,False,31.0,,"Derived line: Other operating expenses (income), net [1082, 895, 779, 790, 886]"
+SNA,Snap-on Inc,Industrials,FY2021-FY2025,False,True,True,True,True,False,71.3,,"Derived line: Other operating expenses (income), net [3279, 3436, 3589, 3550, 3601]"
+SOLV,Solventum Corp,Health care,FY2022-FY2025,False,False,False,True,False,False,37.6,total_assets,"Other retained earnings changes vs. share repurchases [None, -1346, -237, -1]; Derived line: Other operating expenses (income), net [2857, 2887, 3106, 1836]; Derived line: Other non-operating items, net [0, 0, 0, -82]; Missing values [None, None, None, None]"
+STE,STERIS plc,Health care,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+STLD,STEEL DYNAMICS INC,Energy and materials,FY2021-FY2025,True,True,True,True,True,True,2.2,,"Derived line: Other operating expenses (income), net [70, 96, -132, -283, -401]"
+STX,Seagate Technology Holdings plc,Tech,FY2022-FY2026,True,True,True,True,True,True,0.0,,
+STZ,"CONSTELLATION BRANDS, INC.",Consumer staples,FY2021-FY2025,False,True,True,True,True,False,29.5,,"Derived line: Other operating expenses (income), net [666, -2, 15, 3010, 142]; Missing values [None, None, None, None, None]"
+SWK,"STANLEY BLACK & DECKER, INC.",Industrials,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+SWKS,"SKYWORKS SOLUTIONS, INC.",Tech,FY2022-FY2026,True,True,True,True,True,True,0.0,,"Other retained earnings changes vs. share repurchases [221, 52, None, 410, None]"
+TDY,TELEDYNE TECHNOLOGIES INC,Tech,FY2021-FY2025,True,True,True,True,True,True,0.4,,"Other retained earnings changes vs. share repurchases [None, None, None, None, 382]; Derived line: Other non-operating items, net [12, 22, 14, 11, 26]"
+TPL,Texas Pacific Land Corp,Energy and materials,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+TRMB,TRIMBLE INC.,Tech,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+TSN,"TYSON FOODS, INC.",Consumer staples,FY2022-FY2026,True,True,True,True,True,True,1.3,,"Derived line: Other operating expenses (income), net [-108, 667, -106, 217, -116]; Missing values [None, None, None, None, None]"
+TTWO,TAKE TWO INTERACTIVE SOFTWARE INC,Communication,FY2021-FY2025,True,True,True,True,True,True,2.8,,"Derived line: Other non-operating items, net [6, 78, 132, 157, 143]"
+UAL,"United Airlines Holdings, Inc.",Industrials,FY2021-FY2025,True,True,True,True,True,True,0.0,,"Other retained earnings changes vs. share repurchases [-37, -97, -52, 62, 496]"
+UHS,UNIVERSAL HEALTH SERVICES INC,Health care,FY2021-FY2025,True,True,True,True,True,True,0.0,,
+URI,"UNITED RENTALS, INC.",Industrials,FY2021-FY2025,True,True,True,True,True,True,0.2,,"Derived line: Other operating expenses (income), net [5, 0, 28, 3, 1]; Missing values [None, None, None, None, None]"
+VLO,VALERO ENERGY CORP/TX,Energy and materials,FY2021-FY2025,True,True,True,True,True,True,0.9,,"Derived line: Other operating expenses (income), net [87, 127, 33, 44, 1146]"
+VTRS,Viatris Inc,Health care,FY2021-FY2025,True,True,True,True,True,True,0.0,,"Other retained earnings changes vs. share repurchases [None, None, None, None, 785]; Dividends declared vs. dividends paid [-403, -592, -591, -587, -577]; Missing values [None, None, None, None, None]"
+WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,Industrials,FY2021-FY2025,True,True,True,True,True,True,0.5,,"Other retained earnings changes vs. share repurchases [None, None, None, None, -3081]; Derived line: Other non-operating items, net [37, 30, 12, 0, 26]"
+WST,WEST PHARMACEUTICAL SERVICES INC,Health care,FY2021-FY2025,True,True,True,True,True,True,1.7,,"Derived line: Other operating expenses (income), net [8, 27, 31, 21, 51]"
+XYL,Xylem Inc.,Industrials,FY2021-FY2025,True,True,True,True,True,True,2.5,,"Derived line: Other operating expenses (income), net [7, 29, 76, 62, 103]; Derived line: Other non-operating items, net [2, -139, -1, 106, -31]"

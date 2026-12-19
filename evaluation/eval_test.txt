@@ -1,0 +1,6 @@
+TEST set: 16 of 30 companies pass all core checks
+  balance_sheet      28 of 30
+  cash               26 of 30
+  retained_earnings  29 of 30
+  derived            19 of 30
+  errors: XOM
