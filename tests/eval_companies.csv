@@ -1,0 +1,101 @@
+ticker,sector,set
+AAPL,Tech,dev
+ABT,Health care,dev
+ADBE,Tech,dev
+ADP,Industrials,dev
+AMAT,Tech,dev
+AMZN,Consumer discretionary,dev
+APD,Energy and materials,dev
+BA,Industrials,dev
+BBY,Consumer discretionary,dev
+BMY,Health care,dev
+BSX,Health care,dev
+CAT,Industrials,dev
+CHTR,Communication,dev
+CL,Consumer staples,dev
+CMCSA,Communication,dev
+CMG,Consumer discretionary,dev
+COP,Energy and materials,dev
+COST,Consumer staples,dev
+CRM,Tech,dev
+DD,Energy and materials,dev
+DE,Industrials,dev
+DHR,Health care,dev
+DIS,Communication,dev
+DLTR,Consumer discretionary,dev
+DOW,Energy and materials,dev
+ECL,Energy and materials,dev
+EL,Consumer staples,dev
+EOG,Energy and materials,dev
+ETN,Industrials,dev
+FCX,Energy and materials,dev
+FDX,Industrials,dev
+GD,Industrials,dev
+GE,Industrials,dev
+GILD,Health care,dev
+GM,Consumer discretionary,dev
+GWW,Industrials,dev
+HD,Consumer discretionary,dev
+HON,Industrials,dev
+INTC,Tech,dev
+KHC,Consumer staples,dev
+KR,Consumer staples,dev
+LIN,Energy and materials,dev
+MCD,Consumer discretionary,dev
+MDT,Health care,dev
+META,Tech,dev
+MO,Consumer staples,dev
+MRK,Health care,dev
+MSFT,Tech,dev
+NEM,Energy and materials,dev
+NFLX,Communication,dev
+NKE,Consumer discretionary,dev
+NVDA,Tech,dev
+ORCL,Tech,dev
+OXY,Energy and materials,dev
+PAYX,Industrials,dev
+PFE,Health care,dev
+PM,Consumer staples,dev
+QCOM,Tech,dev
+SLB,Energy and materials,dev
+SYK,Health care,dev
+TGT,Consumer staples,dev
+TJX,Consumer discretionary,dev
+TMO,Health care,dev
+TMUS,Communication,dev
+TXN,Tech,dev
+ULTA,Consumer discretionary,dev
+UPS,Industrials,dev
+VZ,Communication,dev
+WMT,Consumer staples,dev
+ZTS,Health care,dev
+ABBV,Health care,test
+ACN,Tech,test
+AMD,Tech,test
+AVGO,Tech,test
+CMI,Industrials,test
+DG,Consumer discretionary,test
+F,Consumer discretionary,test
+GIS,Consumer staples,test
+HCA,Health care,test
+IBM,Tech,test
+INTU,Tech,test
+ITW,Industrials,test
+JNJ,Health care,test
+KMB,Consumer staples,test
+KO,Consumer staples,test
+LLY,Health care,test
+LMT,Industrials,test
+LOW,Consumer discretionary,test
+NOC,Industrials,test
+NOW,Tech,test
+PCAR,Industrials,test
+PG,Consumer staples,test
+ROST,Consumer discretionary,test
+SBUX,Consumer discretionary,test
+T,Communication,test
+TSCO,Consumer discretionary,test
+TSLA,Consumer discretionary,test
+UNP,Industrials,test
+XOM,Energy and materials,test
+YUM,Consumer discretionary,test

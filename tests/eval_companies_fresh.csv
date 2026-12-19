@@ -1,0 +1,101 @@
+ticker,sector,set
+ABNB,Consumer discretionary,fresh
+ADM,Consumer staples,fresh
+ALGN,Health care,fresh
+ANET,Tech,fresh
+APA,Energy and materials,fresh
+APH,Tech,fresh
+APP,Communication,fresh
+AXON,Industrials,fresh
+BF-B,Consumer staples,fresh
+BKR,Energy and materials,fresh
+CARR,Industrials,fresh
+CHD,Consumer staples,fresh
+CIEN,Tech,fresh
+CRL,Health care,fresh
+CRWD,Tech,fresh
+CVNA,Consumer discretionary,fresh
+CVS,Health care,fresh
+CVX,Energy and materials,fresh
+DAL,Industrials,fresh
+DASH,Consumer discretionary,fresh
+DDOG,Tech,fresh
+DHI,Consumer discretionary,fresh
+DPZ,Consumer discretionary,fresh
+DVA,Health care,fresh
+DXCM,Health care,fresh
+EBAY,Consumer discretionary,fresh
+EFX,Industrials,fresh
+EME,Industrials,fresh
+EW,Health care,fresh
+EXPD,Industrials,fresh
+FDXF,Industrials,fresh
+FOX,Communication,fresh
+FSLR,Tech,fresh
+GEV,Industrials,fresh
+HAL,Energy and materials,fresh
+HII,Industrials,fresh
+HLT,Consumer discretionary,fresh
+HPQ,Tech,fresh
+HRL,Consumer staples,fresh
+HSY,Consumer staples,fresh
+IDXX,Health care,fresh
+IFF,Energy and materials,fresh
+ILMN,Health care,fresh
+INCY,Health care,fresh
+IP,Energy and materials,fresh
+IQV,Health care,fresh
+IR,Industrials,fresh
+JBHT,Industrials,fresh
+JBL,Tech,fresh
+KEYS,Tech,fresh
+KLAC,Tech,fresh
+KMI,Energy and materials,fresh
+LDOS,Industrials,fresh
+LH,Health care,fresh
+LHX,Industrials,fresh
+LITE,Tech,fresh
+LVS,Consumer discretionary,fresh
+MAS,Industrials,fresh
+MGM,Consumer discretionary,fresh
+MLM,Energy and materials,fresh
+MOS,Energy and materials,fresh
+MSI,Tech,fresh
+MU,Tech,fresh
+NSC,Industrials,fresh
+NUE,Energy and materials,fresh
+NVR,Consumer discretionary,fresh
+NWS,Communication,fresh
+NXPI,Tech,fresh
+OKTA,Tech,fresh
+ON,Tech,fresh
+ORLY,Consumer discretionary,fresh
+OTIS,Industrials,fresh
+P,Tech,fresh
+PLTR,Tech,fresh
+PTC,Tech,fresh
+PWR,Industrials,fresh
+RL,Consumer discretionary,fresh
+ROK,Industrials,fresh
+RVTY,Health care,fresh
+SNA,Industrials,fresh
+SOLV,Health care,fresh
+STE,Health care,fresh
+STLD,Energy and materials,fresh
+STX,Tech,fresh
+STZ,Consumer staples,fresh
+SWK,Industrials,fresh
+SWKS,Tech,fresh
+TDY,Tech,fresh
+TPL,Energy and materials,fresh
+TRMB,Tech,fresh
+TSN,Consumer staples,fresh
+TTWO,Communication,fresh
+UAL,Industrials,fresh
+UHS,Health care,fresh
+URI,Industrials,fresh
+VLO,Energy and materials,fresh
+VTRS,Health care,fresh
+WAB,Industrials,fresh
+WST,Health care,fresh
+XYL,Industrials,fresh
