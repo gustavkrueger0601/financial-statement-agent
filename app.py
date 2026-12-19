@@ -74,7 +74,7 @@ if run and ticker.strip():
         st.info(note)
 
     if memo:
-        st.subheader("Analyst notes (AI draft)")
+        st.subheader("Analyst notes")
         st.markdown(memo)
 
     labels = model.year_labels
