@@ -36,6 +36,9 @@ with st.form("ticker_form"):
     run = st.form_submit_button("Analyze")
 
 
+WIDE_LABELS = {"_index": st.column_config.TextColumn(width="large")}
+
+
 def table(statement, labels):
     data = {}
     for line in statement.lines:
@@ -79,13 +82,18 @@ if run and ticker.strip():
     for tab, stmt in zip(tabs[:4], (model.income, model.balance, model.retained, model.cash)):
         with tab:
             df = table(stmt, labels)
-            st.dataframe(df.style.format("{:,.0f}", na_rep="–"), width="stretch")
+            st.caption("USD millions, except per-share amounts; shares in millions")
+            styled = df.style.format("{:,.0f}", na_rep="–")
+            per_share = [i for i in df.index if "per share" in i.lower()]
+            if per_share:
+                styled = styled.format("{:,.2f}", na_rep="–", subset=pd.IndexSlice[per_share, :])
+            st.dataframe(styled, width="stretch", column_config=WIDE_LABELS)
             base = stmt.get(stmt.vertical_base).values
             changes = df.pct_change(axis=1, periods=-1).iloc[:, :-1]
             st.caption("Horizontal analysis: change vs. prior year")
-            st.dataframe(changes.style.format("{:.1%}", na_rep="–"), width="stretch")
+            st.dataframe(changes.style.format("{:.1%}", na_rep="–"), width="stretch", column_config=WIDE_LABELS)
     with tabs[4]:
         r = pd.DataFrame(ratios(model), index=labels).T[list(reversed(labels))]
-        st.dataframe(r.style.format("{:,.2f}", na_rep="n/a"), width="stretch")
+        st.dataframe(r.style.format("{:,.2f}", na_rep="n/a"), width="stretch", column_config=WIDE_LABELS)
     st.caption("Source: SEC EDGAR XBRL company facts (Form 10-K). The Sources sheet in the workbook shows "
                "the SEC item behind every line.")
